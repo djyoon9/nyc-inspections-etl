@@ -41,7 +41,7 @@ that is actually posted in each restaurant's window.
 │   ├── test_pipeline.py       # Automated tests (pytest)
 │   └── fixtures/              # Small hand-made input + expected results
 ├── output/                    # Results are located here (mounted into the container)
-└── assets/architecture.png    # Diagram (source: architecture.png)
+└── assets/architecture.png    # Architecture Update
 ```
 
 ## How to Build, Run, and Test
