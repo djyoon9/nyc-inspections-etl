@@ -1,0 +1,22 @@
+[project]
+name = "nyc-inspections-etl"
+version = "1.0.0"
+description = "Containerized ETL pipeline for NYC restaurant inspection results"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

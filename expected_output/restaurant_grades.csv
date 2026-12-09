@@ -1,0 +1,14 @@
+camis,dba,boro,cuisine_description,inspection_date,inspection_type,grade,score,num_violations,num_critical
+40620427,APPLEBEE'S,Staten Island,American,2017-02-23,Cycle Inspection / Initial Inspection,A,2,1,0
+41154226,LAS RAMBLAS,Manhattan,"Latin (Cuban, Dominican, Puerto Rican, South & Central American)",2016-05-05,Cycle Inspection / Initial Inspection,A,7,2,1
+41490406,KING HOUSE,Bronx,Chinese,2017-02-07,Cycle Inspection / Initial Inspection,A,7,1,1
+41642324,TRADESMAN,Brooklyn,American,2017-08-07,Cycle Inspection / Initial Inspection,A,10,2,1
+41652507,SUBWAY,Queens,Soups & Sandwiches,2016-11-09,Cycle Inspection / Initial Inspection,A,10,1,1
+41712988,A-ROMA BAKERY,Brooklyn,Bakery,2016-10-04,Cycle Inspection / Initial Inspection,A,10,2,2
+50000017,HAPPY DRAGON,Bronx,Chinese,2017-08-09,Cycle Inspection / Initial Inspection,A,11,2,1
+50000500,STARBUCKS,Manhattan,Café/Coffee/Tea,2016-10-19,Cycle Inspection / Initial Inspection,A,2,1,0
+50005692,LAYALY CAFE,Queens,Mediterranean,2017-03-22,Cycle Inspection / Re-inspection,A,9,3,1
+50008156,FRESCO TORTILLAS,Bronx,Tex-Mex,2017-08-10,Cycle Inspection / Initial Inspection,A,7,2,1
+50051749,THE EGAN PAVILLION,Bronx,American,2016-10-12,Cycle Inspection / Initial Inspection,A,13,2,2
+50051894,PANDA CAFE,Manhattan,Café/Coffee/Tea,2016-07-13,Pre-permit (Operational) / Initial Inspection,A,13,3,2
+50058069,HENRI'S BACKYARD,Brooklyn,American,2017-06-22,Pre-permit (Operational) / Re-inspection,C,39,4,3

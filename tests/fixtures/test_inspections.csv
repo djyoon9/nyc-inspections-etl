@@ -1,0 +1,16 @@
+camis,dba,boro,building,street,zipcode,cuisine_description,inspection_date,violation_code,critical_flag,score,grade,grade_date,inspection_type
+10000001,Alpha Pizza,Manhattan,1,BROADWAY,10001,Pizza,2025-01-10T00:00:00.000,02B,Critical,12,A,2025-01-10T00:00:00.000,Cycle Inspection / Initial Inspection
+10000001,Alpha Pizza,Manhattan,1,BROADWAY,10001,Pizza,2025-01-10T00:00:00.000,10F,Not Critical,12,A,2025-01-10T00:00:00.000,Cycle Inspection / Initial Inspection
+10000001,Alpha Pizza,Manhattan,1,BROADWAY,10001,Pizza,2024-06-01T00:00:00.000,04L,Critical,30,,,Cycle Inspection / Initial Inspection
+10000001,Alpha Pizza,Manhattan,1,BROADWAY,10001,Pizza,2024-06-20T00:00:00.000,04L,Critical,20,B,2024-06-20T00:00:00.000,Cycle Inspection / Re-inspection
+10000002,  Beta   Bagels ,brooklyn ,22,FULTON   STREET,01201,Bagels/Pretzels,2025-03-05T00:00:00.000,06D,Critical,15,b,2025-03-05T00:00:00.000,Cycle Inspection / Initial Inspection
+10000002,  Beta   Bagels ,brooklyn ,22,FULTON   STREET,01201,Bagels/Pretzels,2025-03-05T00:00:00.000,06D,Critical,15,b,2025-03-05T00:00:00.000,Cycle Inspection / Initial Inspection
+10000002,Beta Bagels,Brooklyn,22,FULTON STREET,01201,Bagels/Pretzels,2025-09-01T00:00:00.000,08A,Not Critical,25,,,Cycle Inspection / Initial Inspection
+10000003,Gamma Grill,Queens,3,MAIN STREET,11354,Chinese,2025-02-02T00:00:00.000,10F,Not Critical,9,A,2025-02-02T00:00:00.000,Cycle Inspection / Initial Inspection
+10000003,Gamma Grill,Queens,3,MAIN STREET,11354,Chinese,not-a-date,10B,Not Critical,9,A,,Cycle Inspection / Initial Inspection
+10000004,Delta Deli,0,4,ELM STREET,10002,Sandwiches,2025-04-04T00:00:00.000,10F,Not Critical,10,A,2025-04-04T00:00:00.000,Cycle Inspection / Initial Inspection
+10000005,Epsilon Eats,Bronx,5,GRAND CONCOURSE,10451,American,1900-01-01T00:00:00.000,,Not Applicable,,,,
+,No Id Cafe,Bronx,6,GRAND CONCOURSE,10451,American,2025-05-05T00:00:00.000,10F,Not Critical,8,A,2025-05-05T00:00:00.000,Cycle Inspection / Initial Inspection
+10000006,Zeta Diner,Staten Island,7,VICTORY BOULEVARD,10301,American,2025-06-06T00:00:00.000,04A,Critical,abc,A,2025-06-06T00:00:00.000,Cycle Inspection / Initial Inspection
+10000007,Eta Tacos,Bronx,8,ARTHUR AVENUE,10458,Mexican,2025-07-07T00:00:00.000,10F,Not Critical,-5,A,2025-07-07T00:00:00.000,Cycle Inspection / Initial Inspection
+10000008,Theta Thai,Bronx,9,ARTHUR AVENUE,10458,Thai,07/15/2025,,Not Applicable,,,,Administrative Miscellaneous / Initial Inspection

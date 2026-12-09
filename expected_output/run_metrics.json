@@ -1,0 +1,21 @@
+{
+  "run_at_utc": "2026-12-09T08:53:26+00:00",
+  "source": "data/sample_inspections.csv",
+  "records_read": 172,
+  "duplicates_removed": 2,
+  "records_rejected": 6,
+  "rejected_by_reason": {
+    "invalid_score": 3,
+    "not_yet_inspected": 3
+  },
+  "records_valid": 164,
+  "inspections_built": 70,
+  "restaurants_written": 13,
+  "boroughs_written": 5,
+  "output_files": {
+    "restaurant_grades": "output/restaurant_grades.csv",
+    "borough_summary": "output/borough_summary.csv",
+    "rejected_rows": "output/rejected_rows.csv"
+  },
+  "elapsed_seconds": 0.04
+}

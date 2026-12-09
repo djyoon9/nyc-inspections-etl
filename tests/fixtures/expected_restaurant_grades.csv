@@ -1,0 +1,4 @@
+camis,dba,boro,cuisine_description,inspection_date,inspection_type,grade,score,num_violations,num_critical
+10000001,Alpha Pizza,Manhattan,Pizza,2025-01-10,Cycle Inspection / Initial Inspection,A,12,2,1
+10000002,Beta Bagels,Brooklyn,Bagels/Pretzels,2025-03-05,Cycle Inspection / Initial Inspection,B,15,1,1
+10000003,Gamma Grill,Queens,Chinese,2025-02-02,Cycle Inspection / Initial Inspection,A,9,1,0

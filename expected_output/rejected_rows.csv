@@ -1,0 +1,7 @@
+camis,dba,boro,building,street,zipcode,cuisine_description,inspection_date,violation_code,critical_flag,score,grade,grade_date,inspection_type,reject_reason
+50066251,KINI,Queens,4227,35TH AVE,11101,Other,01/01/1900,,Not Applicable,,,,,not_yet_inspected
+50067644,NIEVES TIA MIMI ICEES,Queens,8914,ROOSEVELT AVE,11372,Other,01/01/1900,,Not Applicable,,,,,not_yet_inspected
+41490406,KING HOUSE,Bronx,2381,WESTCHESTER AVENUE,10461,Chinese,08/08/2014,02B,Critical,-1,,,Cycle Inspection / Initial Inspection,invalid_score
+50064055,ANAND RESTAURANT,Missing,N/A,N/A,N/A,Other,01/01/1900,,Not Applicable,,,,,not_yet_inspected
+41490406,KING HOUSE,Bronx,2381,WESTCHESTER AVENUE,10461,Chinese,08/08/2014,04N,Critical,-1,,,Cycle Inspection / Initial Inspection,invalid_score
+41490406,KING HOUSE,Bronx,2381,WESTCHESTER AVENUE,10461,Chinese,08/08/2014,06A,Critical,-1,,,Cycle Inspection / Initial Inspection,invalid_score

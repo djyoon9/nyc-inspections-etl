@@ -1,0 +1,4 @@
+boro,restaurants,grade_a,grade_b,grade_c,pct_grade_a,avg_score,avg_critical_violations
+Brooklyn,1,0,1,0,0.0,15.0,1.0
+Manhattan,1,1,0,0,100.0,12.0,1.0
+Queens,1,1,0,0,100.0,9.0,0.0
