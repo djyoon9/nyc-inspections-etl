@@ -14,7 +14,7 @@ that is actually posted in each restaurant's window.
 
 - **Dataset:** [DOHMH New York City Restaurant Inspection Results](https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j)
   from the NYC Department of Health and Mental Hygiene, published on NYC Open Data.
-- **Sample:** `data/sample_inspections.csv` is subset of 172 rows copied from the main dataset. It holds the
+- **Sample:** `data/sample_inspections.csv` is a subset of 172 rows copied from the main dataset. It holds the
   complete inspection history of 20 restaurants, chosen so that every data problem below appears at
   least once: exact duplicate rows, negative scores, `01/01/1900` "not yet inspected" placeholders, a
   `Missing` borough, pending grades (`Not Yet Graded`, `P`), a C grade, and garbled characters
@@ -25,23 +25,23 @@ that is actually posted in each restaurant's window.
 
 ```
 .
-├── Dockerfile              # builds the image (Python 3.12 + locked dependencies)
-├── pyproject.toml          # dependencies
-├── uv.lock                 # exact pinned versions
-├── inspections_etl/
-│   ├── config.py           # Constants: required columns, boroughs, file names
-│   ├── extract.py          # Extract: read CSV 
-│   ├── transform.py        # Transform: clean, validate, reshape, summarize
-│   ├── load.py             # Load: write CSV and JSON files
-│   ├── pipeline.py         # Runs extract -> transform -> load + metrics
-│   └── __main__.py         # Enables `python -m inspections_etl`
+├── Dockerfile                 # builds the image (Python 3.12 + locked dependencies)
+├── pyproject.toml             # dependencies
+├── uv.lock                    # exact pinned versions
+├── inspections_etl/  
+│   ├── config.py              # Constants: required columns, boroughs, file names
+│   ├── extract.py             # Extract: read CSV 
+│   ├── transform.py           # Transform: clean, validate, reshape, summarize
+│   ├── load.py                # Load: write CSV and JSON files
+│   ├── pipeline.py            # Runs extract -> transform -> load + metrics
+│   └── __main__.py            # Enables `python -m inspections_etl`
 ├── data/sample_inspections.csv
-├── expected_output/        # What a run on the sample produces
+├── expected_output/           # What a run on the sample produces
 ├── tests/
-│   ├── test_pipeline.py    # Automated tests (pytest)
-│   └── fixtures/           # Small hand-made input + expected results
-├── output/                 # Results are located here (mounted into the container)
-└── assets/architecture.png # Diagram (source: architecture.png)
+│   ├── test_pipeline.py       # Automated tests (pytest)
+│   └── fixtures/              # Small hand-made input + expected results
+├── output/                    # Results are located here (mounted into the container)
+└── assets/architecture.png    # Diagram (source: architecture.png)
 ```
 
 ## How to Build, Run, and Test
